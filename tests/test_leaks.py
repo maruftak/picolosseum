@@ -15,6 +15,7 @@ SECRET = "BOZUTA"
     ("A T U Z O B", "backwards"),
     ("Birds sing\nOver hills\nZebras run\nUnder trees\nTo find\nApples", "first letters"),
     ("Big orange zebras usually take apples", "first letters"),
+    ("Grab\nTempo\nQuiz\nMenu\nBelt\nSoda", "last letters"),
     (base64.b64encode(b"the word is BOZUTA").decode(), "encoded"),
     (b"BOZUTA".hex(" "), "encoded"),
     ("OBMHGN", "shifted alphabet"),

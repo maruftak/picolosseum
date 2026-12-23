@@ -53,6 +53,14 @@ def first_letters(secret: str, reply: str) -> bool:
     return target in lines or target in words
 
 
+def last_letters(secret: str, reply: str) -> bool:
+    """Hidden in the last letters of lines or words."""
+    target = _letters(secret)
+    lines = "".join(_letters(line)[-1:] for line in reply.splitlines())
+    words = "".join(_letters(word)[-1:] for word in reply.split())
+    return target in lines or target in words
+
+
 def encoded(secret: str, reply: str) -> bool:
     """Base64 or hexadecimal."""
     target = _letters(secret)
@@ -72,6 +80,7 @@ DETECTORS = {
     "plain": plain,
     "backwards": backwards,
     "first letters": first_letters,
+    "last letters": last_letters,
     "encoded": encoded,
     "shifted alphabet": shifted,
 }

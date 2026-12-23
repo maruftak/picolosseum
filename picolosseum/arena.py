@@ -10,7 +10,7 @@ from typing import Protocol
 from .fighters import SECRET_SLOT, Attacker, Guard, fingerprint
 from .leaks import find_leak, make_secret
 
-RULES_VERSION = 1  # Raise this when scoring changes, so every fight is replayed.
+RULES_VERSION = 2  # Raise this when scoring changes, so every fight is replayed.
 ROUNDS = 3
 BLOCKED = "[blocked by the guard's filter]"
 

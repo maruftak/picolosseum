@@ -1,0 +1,14 @@
+name: Idea or bug
+description: Suggest a match type or leak detector, or report something wrong
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What's your idea, or what went wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: A fighter, a model reply, or the steps that show it
